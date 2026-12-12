@@ -1,3 +1,7 @@
+<!-- TEKNOFEST-REPOSITORY-NAME:START -->
+> **Canonical repository:** `teknofest-cevre-enerji-yesil-mimar`
+<!-- TEKNOFEST-REPOSITORY-NAME:END -->
+
 <p align="center">
   <a href="https://www.teknofest.org/">
     <img src="https://img.shields.io/badge/TEKNOFEST_PROJECT-ARAT_DYNAMICS-0B3D91?style=for-the-badge" alt="TEKNOFEST Project by Arat Dynamics" />
@@ -34,7 +38,7 @@ Karmaşık sistemlerin mimarisini, Trabzon'un hırçın ama bereketli doğasınd
 
 ## 📂 Dosya Yapısı (Project Architecture)
 ```bash
-teknofest_cevre_ve_enerji/
+teknofest-cevre-enerji-yesil-mimar/
 ├── elite_energy_core/   # Çekirdek kütüphane
 ├── modules/             # Fonksiyonel modüller
 │   ├── energy_analyzer.py   # Tahminleme & ML
@@ -102,13 +106,13 @@ Başarılı bir rapor sadece "ne yaptığınızı" değil, "nasıl ölçeklenece
 Bu rehber, teknolojik bağımsızlık ve yeşil enerji vizyonuyla herkese açıktır.
 
 > [!TIP]
-> **GreenArchitect-TR** felsefesini projenize entegre etmek için [CONTRIBUTING.md](file:///c:/github%20repolar%C4%B1m/teknofest_cevre_ve_enerji/CONTRIBUTING.md) dosyasını inceleyin.
+> **GreenArchitect-TR** felsefesini projenize entegre etmek için [CONTRIBUTING.md](file:///c:/github%20repolar%C4%B1m/teknofest-cevre-enerji-yesil-mimar/CONTRIBUTING.md) dosyasını inceleyin.
 
 *“En temiz enerji, israf edilmeyendir.”*
 
 ---
 
-© 2025 Bahattin Yunus Çetin. Licensed under [MIT](file:///c:/github%20repolar%C4%B1m/teknofest_cevre_ve_enerji/LICENSE).
+© 2025 Bahattin Yunus Çetin. Licensed under [MIT](file:///c:/github%20repolar%C4%B1m/teknofest-cevre-enerji-yesil-mimar/LICENSE).
 <p align="center">
   <img src="https://img.shields.io/badge/Powered%20By-TEKNOFEST-red?style=for-the-badge&logo=rocket&logoColor=white" alt="TEKNOFEST Support">
 </p>
