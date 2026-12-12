@@ -8,7 +8,7 @@
   </a>
 </p>
 
-﻿# 🍃 GreenArchitect-TR: Elite Command Center for Environment & Energy
+﻿# 🍃 YEŞİL MİMAR-TR: Elite Command Center for Environment & Energy
 > **Sürdürülebilir Mimari, Akıllı Enerji, Maksimum Verimlilik.**
 
 ![TEKNOFEST 2025](https://img.shields.io/badge/TEKNOFEST-2025-blue.svg?style=for-the-badge)
@@ -19,7 +19,7 @@
 ---
 
 ## 🛰️ Görev Vizyonu (Mission Vision)
-**GreenArchitect-TR**, TEKNOFEST Çevre ve Enerji Teknolojileri Yarışması kulvarında yarışan mühendisler ve mimarlar için tasarlanmış bir "Elite Command Center" rehberidir. Bu repo, ham veriyi çevresel bir kazanımı olan stratejik bilgiye dönüştürme felsefesiyle hazırlanmıştır.
+**YEŞİL MİMAR-TR**, TEKNOFEST Çevre ve Enerji Teknolojileri Yarışması kulvarında yarışan mühendisler ve mimarlar için tasarlanmış bir "Elite Command Center" rehberidir. Bu repo, ham veriyi çevresel bir kazanımı olan stratejik bilgiye dönüştürme felsefesiyle hazırlanmıştır.
 
 Bir **IT Architect** perspektifiyle; enerji yönetimi sadece kablolardan ibaret değil, doğa ile teknolojinin optimize edilmiş senfonisidir.
 
@@ -106,7 +106,7 @@ Başarılı bir rapor sadece "ne yaptığınızı" değil, "nasıl ölçeklenece
 Bu rehber, teknolojik bağımsızlık ve yeşil enerji vizyonuyla herkese açıktır.
 
 > [!TIP]
-> **GreenArchitect-TR** felsefesini projenize entegre etmek için [CONTRIBUTING.md](file:///c:/github%20repolar%C4%B1m/teknofest-cevre-enerji-yesil-mimar/CONTRIBUTING.md) dosyasını inceleyin.
+> **YEŞİL MİMAR-TR** felsefesini projenize entegre etmek için [CONTRIBUTING.md](file:///c:/github%20repolar%C4%B1m/teknofest-cevre-enerji-yesil-mimar/CONTRIBUTING.md) dosyasını inceleyin.
 
 *“En temiz enerji, israf edilmeyendir.”*
 
